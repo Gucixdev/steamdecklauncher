@@ -43,5 +43,6 @@ debug = "line-tables-only"
 opt-level = 1
 
 [dev-dependencies]
+lazyui = { path = "../lazyUI-rs", default-features = false, features = ["gui"] }
 iced_test = "0.14"
 iced_runtime = "0.14"
